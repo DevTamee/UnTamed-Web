@@ -19,7 +19,7 @@ h2{font-family:'Pixelify Sans',cursive;font-size:1.45rem;color:var(--primary-dee
 .biome-card:hover{transform:translateY(-3px);border-color:var(--primary);background:var(--card)}
 .biome-card.selected{border-color:var(--primary);background:var(--card);box-shadow:0 0 0 3px rgba(26,115,232,.18)}
 .biome-card h3{font-family:'Pixelify Sans',cursive;font-size:1rem;color:var(--text-primary)}
-.biome-art{width:52px;height:52px;margin-bottom:.5rem}
+.biome-art{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;margin-bottom:.5rem}
 .submit-btn{width:100%;padding:.95rem;border:none;border-radius:10px;background:linear-gradient(180deg,#2f8ae8,#1664c8);box-shadow:0 4px 0 var(--primary-deep);color:#fff;font-family:'Pixelify Sans',cursive;font-size:1.1rem;font-weight:700;cursor:pointer}
 .submit-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--primary-deep)}
 .submit-btn:disabled{opacity:.6;cursor:not-allowed}
