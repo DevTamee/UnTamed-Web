@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UnTamed Civ Event Registration</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button type="button" id="themeToggle">Dark mode</button>
+<main>
+  <header>
+    <div class="logo-wrapper"><h1 class="logo-title">UnTamed</h1></div>
+    <p class="tagline">Civ Event Registration</p>
+  </header>
+
+  <section class="registration-card">
+    <h2>Join a nation</h2>
+    <p class="notice"><strong>Limited slots!</strong> Register early.</p>
+    <form id="nationForm">
+      <div class="form-group">
+        <label for="ign">Minecraft username</label>
+        <input id="ign" maxlength="17" autocomplete="off" required>
+      </div>
+      <div class="form-group">
+        <label for="discordTag">Discord username</label>
+        <input id="discordTag" maxlength="37" autocomplete="off" required>
+      </div>
+      <input id="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-group">
+        <label>Preferred biome</label>
+        <div class="biome-options">
+          <button type="button" class="biome-card" data-biome="snow" aria-pressed="false"><img class="biome-art" src="snow.jpg" alt=""><h3>Snow</h3></button>
+          <button type="button" class="biome-card" data-biome="plains" aria-pressed="false"><img class="biome-art" src="plains.jpg" alt=""><h3>Plains</h3></button>
+          <button type="button" class="biome-card" data-biome="desert" aria-pressed="false"><img class="biome-art" src="desert.jpg" alt=""><h3>Desert</h3></button>
+          <button type="button" class="biome-card" data-biome="jungle" aria-pressed="false"><img class="biome-art" src="jungle.jpg" alt=""><h3>Jungle</h3></button>
+        </div>
+      </div>
+      <button type="submit" class="submit-btn">Register</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+
+  <section class="leaderboard">
+    <h2>Registered players: <span id="total">…</span></h2>
+    <p id="counts"></p>
+    <input id="search" type="search" placeholder="Search username" aria-label="Search username">
+    <ul id="playerList"></ul>
+  </section>
+  <footer>UnTamed</footer>
+</main>
+<script src="script.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>
