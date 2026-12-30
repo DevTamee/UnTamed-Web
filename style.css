@@ -75,3 +75,13 @@ footer{color:#fff;text-shadow:0 1px 3px #000}
 :root[data-theme="dark"] .registration-card .form-group input,:root[data-theme="dark"] .registration-card .biome-card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);box-shadow:inset 0 1px 1px rgba(255,255,255,.12)}
 :root[data-theme="dark"] .registration-card .form-group input:focus,:root[data-theme="dark"] .registration-card .biome-card:hover{background:rgba(255,255,255,.16)}
 :root[data-biome] .registration-card .biome-card.selected{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent)}
+/* Liquid glass everywhere else */
+header,.leaderboard,#themeToggle{background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.45) 50%,rgba(255,255,255,.62));-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);border:1px solid rgba(255,255,255,.65);box-shadow:inset 0 1px 1px rgba(255,255,255,.9),0 20px 45px -15px rgba(0,0,0,.45)}
+header,.leaderboard{border-radius:28px}
+.tagline,#counts,#playerList .empty{color:var(--text-primary)}
+.notice{background:rgba(255,236,170,.65);border-color:rgba(255,255,255,.7);border-radius:999px;box-shadow:inset 0 1px 2px rgba(255,255,255,.9)}
+#search{background:rgba(255,255,255,.45);border-color:rgba(255,255,255,.75);border-radius:999px}
+#playerList li{border-color:rgba(127,150,180,.35)}
+:root[data-theme="dark"] header,:root[data-theme="dark"] .leaderboard,:root[data-theme="dark"] #themeToggle{background:linear-gradient(135deg,rgba(30,45,70,.72),rgba(12,20,32,.55) 50%,rgba(30,45,70,.65));border-color:rgba(255,255,255,.2);box-shadow:inset 0 1px 1px rgba(255,255,255,.25),0 20px 45px -15px rgba(0,0,0,.7)}
+:root[data-theme="dark"] .notice{background:rgba(90,65,10,.6);border-color:rgba(255,217,138,.4);box-shadow:none}
+:root[data-theme="dark"] #search{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)}
