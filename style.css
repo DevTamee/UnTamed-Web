@@ -42,9 +42,25 @@ footer{text-align:center;font-size:.75rem;color:var(--muted);padding-bottom:2rem
 .notice{background:#fff4d6;border:1px solid #e0a030;color:#6b4700;border-radius:10px;padding:.65rem .9rem;margin-bottom:1.5rem;font-size:.9rem;text-align:center}
 #themeToggle{position:absolute;top:1rem;right:1rem;padding:.45rem .9rem;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text-primary);font:inherit;font-size:.8rem;cursor:pointer}
 :root[data-theme="dark"]{color-scheme:dark;--bg:#0c1420;--bg-secondary:#1a2739;--primary:#5aa2ff;--primary-deep:#9cc8ff;--card:#131e2e;--border:#2a3c55;--muted:#8ea6c0;--text-primary:#e8f0fa;--text-secondary:#b3c6da}
-:root[data-theme="dark"] body{background:radial-gradient(1200px 600px at 50% -10%,#17304f 0%,transparent 60%),var(--bg)}
 :root[data-theme="dark"] .logo-title{background-image:linear-gradient(180deg,#bfe0ff,#5aa2ff);-webkit-text-stroke-color:#0d3a7a}
 :root[data-theme="dark"] .submit-btn{box-shadow:0 4px 0 #0d3a7a}
 :root[data-theme="dark"] .notice{background:#33280f;color:#ffd98a}
 :root[data-theme="dark"] #status.error{color:#ff8a80}
 :root[data-theme="dark"] #status.ok{color:#7ee29a}
+html{background:#10233f}
+body{background:transparent}
+body::before{content:"";position:fixed;inset:-24px;z-index:-1;background:url(bg.jpg) center/cover;filter:blur(6px) brightness(.85)}
+:root[data-theme="dark"] body::before{filter:blur(6px) brightness(.55)}
+:root[data-biome="snow"] body::before{background-image:url(snow.jpg)}
+:root[data-biome="plains"] body::before{background-image:url(plains.jpg)}
+:root[data-biome="desert"] body::before{background-image:url(desert.jpg)}
+:root[data-biome="jungle"] body::before{background-image:url(jungle.jpg)}
+:root[data-biome="snow"]{--accent:#1673b8}
+:root[data-biome="plains"]{--accent:#2f7d32}
+:root[data-biome="desert"]{--accent:#a85f0c}
+:root[data-biome="jungle"]{--accent:#146b43}
+:root[data-biome] .submit-btn{background:var(--accent);box-shadow:0 4px 0 rgba(0,0,0,.35)}
+:root[data-biome] .biome-card.selected{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent)}
+:root[data-biome] .registration-card,:root[data-biome] .leaderboard{border-top:6px solid var(--accent)}
+header{background:var(--card);border-radius:16px;padding:1rem;margin-top:1.5rem;box-shadow:0 12px 32px -18px rgba(0,0,0,.5)}
+footer{color:#fff;text-shadow:0 1px 3px #000}
