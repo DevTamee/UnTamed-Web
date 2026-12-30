@@ -22,3 +22,15 @@ themeToggle.addEventListener('click', () => {
     // Theme still changes, it just is not remembered
   }
 });
+
+// Match the page to the picked biome
+const biomeCards = document.querySelectorAll('.biome-card');
+const biomeObserver = new MutationObserver(() => {
+  const selected = document.querySelector('.biome-card.selected');
+  if (selected === null) {
+    delete document.documentElement.dataset.biome;
+  } else {
+    document.documentElement.dataset.biome = selected.dataset.biome;
+  }
+});
+biomeCards.forEach((card) => biomeObserver.observe(card, { attributes: true, attributeFilter: ['class'] }));
