@@ -1,0 +1,41 @@
+:root{--bg:#f4faff;--bg-secondary:#eaf4ff;--primary:#1a73e8;--primary-deep:#0d3a7a;--card:#fff;--border:#cfe2f5;--muted:#64809c;--text-primary:#1c2b3a;--text-secondary:#4d6478}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:radial-gradient(1200px 600px at 50% -10%,#dceeff 0%,transparent 60%),var(--bg);color:var(--text-primary);min-height:100vh;line-height:1.6}
+main{max-width:820px;margin:0 auto;padding:2.5rem 1.25rem 3rem}
+header{text-align:center;margin-bottom:2.25rem}
+.logo-wrapper{display:inline-block;padding:.35rem 1.25rem;margin-bottom:.75rem}
+.logo-title{font-family:'Pixelify Sans',cursive;font-size:clamp(2.6rem,7vw,3.75rem);line-height:1.05;background:linear-gradient(180deg,#2f8ae8,#1660c4 55%,#0d3a7a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px var(--primary-deep);paint-order:stroke fill;filter:drop-shadow(0 3px 0 rgba(13,58,122,.18))}
+.tagline{font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.registration-card,.leaderboard{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:2rem 2.25rem;margin-bottom:1.75rem;box-shadow:0 12px 32px -18px rgba(13,58,122,.22)}
+h2{font-family:'Pixelify Sans',cursive;font-size:1.45rem;color:var(--primary-deep);margin-bottom:1.5rem}
+.leaderboard h2{margin-bottom:.35rem}
+.form-group{margin-bottom:1.6rem}
+.form-group label{display:block;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:.55rem}
+.form-group input,#search{width:100%;padding:.85rem 1rem;background:var(--bg-secondary);border:1.5px solid var(--border);border-radius:10px;font:inherit;color:var(--text-primary)}
+.form-group input:focus,#search:focus{outline:none;background:var(--card);border-color:var(--primary);box-shadow:0 0 0 4px rgba(26,115,232,.14)}
+.biome-options{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}
+.biome-card{display:flex;flex-direction:column;align-items:center;padding:.9rem .6rem;background:var(--bg-secondary);border:2px solid var(--border);border-radius:12px;cursor:pointer;font:inherit;transition:.18s}
+.biome-card:hover{transform:translateY(-3px);border-color:var(--primary);background:var(--card)}
+.biome-card.selected{border-color:var(--primary);background:var(--card);box-shadow:0 0 0 3px rgba(26,115,232,.18)}
+.biome-card h3{font-family:'Pixelify Sans',cursive;font-size:1rem;color:var(--text-primary)}
+.biome-dot{width:32px;height:32px;border-radius:6px;margin-bottom:.5rem}
+.submit-btn{width:100%;padding:.95rem;border:none;border-radius:10px;background:linear-gradient(180deg,#2f8ae8,#1664c8);box-shadow:0 4px 0 var(--primary-deep);color:#fff;font-family:'Pixelify Sans',cursive;font-size:1.1rem;font-weight:700;cursor:pointer}
+.submit-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--primary-deep)}
+.submit-btn:disabled{opacity:.6;cursor:not-allowed}
+.trap{position:absolute;left:-9999px}
+#status{min-height:1.6em;margin-top:.9rem;text-align:center;font-weight:600}
+#status.error{color:#c0392b}
+#status.ok{color:#1e7a3c}
+#counts{color:var(--muted);font-size:.85rem;margin-bottom:1rem}
+#playerList{list-style:none}
+#playerList li{padding:.7rem .25rem;border-bottom:1px solid var(--border)}
+#playerList li:last-child{border-bottom:none}
+.player-info{display:flex;align-items:center;gap:.7rem;min-width:0}
+.player-swatch{width:14px;height:14px;border-radius:4px;flex-shrink:0}
+.player-name{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.player-biome{font-size:.62rem;font-weight:600;text-transform:uppercase;color:var(--muted);background:var(--bg-secondary);border:1px solid var(--border);padding:.15rem .5rem;border-radius:6px}
+#playerList .empty{text-align:center;color:var(--muted);font-size:.85rem}
+footer{text-align:center;font-size:.75rem;color:var(--muted);padding-bottom:2rem}
+@media(max-width:620px){.registration-card,.leaderboard{padding:1.5rem 1.25rem}.biome-options{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
