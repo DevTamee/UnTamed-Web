@@ -1,5 +1,5 @@
 // Paste your Google Apps Script web app URL here (see SETUP.md)
-const API_URL = 'https://script.google.com/macros/s/AKfycbxrhpTq59Ac7Td6ks5oZoOWgnPzAKUVVNomzCrwSKP0d5ab_2nVQQCDbMA0taSHipQC/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbyGzvjJ8hLZa3za4_9TOS89wV5j_ztvDZpSfo2-8o08TMX12tuLqoMANTo4qWgY8JSk4A/exec';
 
 const biomes = {
   snow:   { label: 'Snow',   color: '#59a9e0' },
