@@ -50,7 +50,7 @@ function render() {
     panel.id = key;
     panel.style.setProperty('--nation', nation.color);
     panel.style.borderTopColor = nation.color;
-    create(panel, 'h2', '', nation.name);
+    create(panel, 'h2', '', `${nation.name} (${everyone.length})`);
     addGroup(panel, 'Leader', shown.filter((player) => player.leader), true);
     addGroup(panel, 'Citizens', shown.filter((player) => !player.leader), false);
     if (everyone.length === 0) create(panel, 'p', '', 'To be announced');
@@ -69,7 +69,7 @@ async function load() {
     const data = await (await fetch(`${match[1]}?view=nations`)).json();
     // An old deployment has no nation field
     players = data.players.filter((player) => nations[player.nation]);
-    summary.textContent = players.length ? `4 nations, ${players.length} citizens` : 'Final teams are not announced yet';
+    summary.textContent = players.length ? `Total in final nations: ${players.length}` : 'Final teams are not announced yet';
   } catch (error) {
     summary.textContent = 'Could not load the nations. Refresh to try again.';
   }
