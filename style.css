@@ -85,3 +85,4 @@ header,.leaderboard{border-radius:28px}
 :root[data-theme="dark"] header,:root[data-theme="dark"] .leaderboard,:root[data-theme="dark"] #themeToggle{background:linear-gradient(135deg,rgba(30,45,70,.72),rgba(12,20,32,.55) 50%,rgba(30,45,70,.65));border-color:rgba(255,255,255,.2);box-shadow:inset 0 1px 1px rgba(255,255,255,.25),0 20px 45px -15px rgba(0,0,0,.7)}
 :root[data-theme="dark"] .notice{background:rgba(90,65,10,.6);border-color:rgba(255,217,138,.4);box-shadow:none}
 :root[data-theme="dark"] #search{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)}
+.page-link{display:inline-block;margin-top:.6rem;color:var(--text-primary);font-weight:600}
