@@ -102,3 +102,4 @@ main.wide{max-width:980px}
 .citizen img{width:28px;height:28px;border-radius:5px;image-rendering:pixelated}
 .citizen.ruler{border:2px solid #e0a030;font-size:1rem}
 @media(max-width:700px){#nations{grid-template-columns:1fr}.territory{min-height:100px}}
+#summary{font-family:"Pixelify Sans",cursive;font-size:1.6rem}
